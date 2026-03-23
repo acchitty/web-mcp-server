@@ -74,4 +74,4 @@ Add to your MCP config (e.g. `mcp_config.json`):
 
 ## License
 
-MIT
+DWYW (Do Whatever You Want)
