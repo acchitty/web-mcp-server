@@ -1,0 +1,8 @@
+httpx
+beautifulsoup4
+duckduckgo-search
+googlesearch-python
+boto3
+pandas
+wikipedia
+youtube-transcript-api
